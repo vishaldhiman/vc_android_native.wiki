@@ -8,13 +8,9 @@
 http://localhost:3002/users.json
 
 Type: POST
-
 params:
-
 user[email]
-
 user[password]
-
 user[username]
 
 Note: though not required, for simplicity, lets keep username & email same
