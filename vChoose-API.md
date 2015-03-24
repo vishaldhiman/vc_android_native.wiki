@@ -26,7 +26,7 @@ params:
 * email
 * password
 
-Response: error message, or success. On success, save the "authentication_token": "mVxun2LxV-3_VziMn58A". Include this authentication_token in the header for all subsequent calls
+Response: error message, or success. On success, save the "auth_token": "mVxun2LxV-3_VziMn58A". Include this and name it as 'authentication_token' in the header for all subsequent calls
 
 ### Autocomplete search
 http://localhost:3002/api/v1/public/autocomplete?term=bu&count=5
