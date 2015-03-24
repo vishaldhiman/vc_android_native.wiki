@@ -27,3 +27,17 @@ params:
 * password
 
 Response: error message, or success. On success, save the "authentication_token": "mVxun2LxV-3_VziMn58A". Include this authentication_token in the header for all subsequent calls
+
+### Autocomplete search
+http://localhost:3002/api/v1/public/autocomplete?term=bu&count=5
+
+Notes:
+* Login authentication_token not required. Though you should pass it so that we can save what users are searching for what - much like google.
+* count is just a hint to the max number is suggestions requested. That is, even if request 5, you may only get 3 results is that is all that is found but it will never exceed 5. Therefore, length(results) <= count
+
+### Autocomplete tag
+http://localhost:3002/api/v1/public/tag/autocomplete?term=v
+
+Notes:
+* Login authentication_token not required. Though you should pass it so that we can save what users are searching for what - much like google.
+
