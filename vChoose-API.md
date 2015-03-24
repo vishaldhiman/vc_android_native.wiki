@@ -6,6 +6,17 @@
 
 ## API Calls
 
+### Search
+http://vchoose.us/api/v1/public/search.json?search_locations=Highland%20park%20pittsburgh&search_tags=Italian&radius=1&search_priority=relevance
+
+Type: GET
+
+params:
+* search_locations (required)
+* search_tags (>= 3 chars)
+* radius (required) - radius of search
+* search_priority (optional) - relevance (default)/ avg_rating/price_asc/price_desc/rating_price
+
 ### Signup via email
 http://localhost:3002/users.json
 
@@ -68,7 +79,7 @@ Type: POST
 Params:
 * tag_name = 'Vegan' or any other tag name selected by user
 * taggable_type = 'MenuItem'  (for now only menuitem is supported)
-* taggable_id = meni_item_id   (number ID for the dish)
+* taggable_id = menu_item_id   (number ID for the dish)
 
 Notes:
 * authentication_token is optional in the header, but please pass it so that we can save it for the user.
