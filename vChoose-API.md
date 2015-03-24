@@ -59,3 +59,16 @@ Notes:
 * authentication_token is required
 * The parameter rating[rateable_type] can be changed in future to allow ratings for other objects - for now only MenuItem is supported
 * In the example shown above, the menu_item_id is 2972 (which is part of search results). The rating is 5
+
+### Add Tag
+http://localhost:3002/tag_assignments.json
+
+Type: POST
+
+Params:
+* tag_name = 'Vegan' or any other tag name selected by user
+* taggable_type = 'MenuItem'  (for now only menuitem is supported)
+* taggable_id = meni_item_id   (number ID for the dish)
+
+Notes:
+* authentication_token is optional in the header, but please pass it so that we can save it for the user.
