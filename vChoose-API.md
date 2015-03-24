@@ -18,7 +18,7 @@ params:
 * search_priority (optional) - relevance (default)/ avg_rating/price_asc/price_desc/rating_price
 
 ### Signup via email
-http://localhost:3002/users.json
+http://vchoose.us/users.json
 
 Type: POST
 
@@ -31,7 +31,7 @@ Note: though not required, for simplicity, lets keep username & email same
 Response: error message, or success. On success, save the "authentication_token": "mVxun2LxV-3_VziMn58A". This token is the same as if the user is logged in
 
 ### Login via email
-http://localhost:3002/users/sign_in.json
+http://vchoose.us/users/sign_in.json
 
 Type: POST
 
@@ -42,7 +42,7 @@ params:
 Response: error message, or success. On success, save the "auth_token": "mVxun2LxV-3_VziMn58A". Include this and name it as 'authentication_token' in the header for all subsequent calls
 
 ### Autocomplete search
-http://localhost:3002/api/v1/public/autocomplete?term=bu&count=5
+http://vchoose.us/api/v1/public/autocomplete?term=bu&count=5
 
 Type: GET
 
@@ -51,7 +51,7 @@ Notes:
 * count is just a hint to the max number is suggestions requested. That is, even if request 5, you may only get 3 results is that is all that is found but it will never exceed 5. Therefore, length(results) <= count
 
 ### Autocomplete tag
-http://localhost:3002/api/v1/public/tag/autocomplete?term=v
+http://vchoose.us/api/v1/public/tag/autocomplete?term=v
 
 Type: GET
 
@@ -59,7 +59,7 @@ Notes:
 * Login authentication_token not required. Though you should pass it so that we can save what users are searching for what - much like google.
 
 ### Submit Ratings
-http://localhost:3002/api/v1/public/menu_items/2972/rate/5?format=json
+http://vchoose.us/api/v1/public/menu_items/2972/rate/5?format=json
 
 Type: POST
 
@@ -72,7 +72,7 @@ Notes:
 * In the example shown above, the menu_item_id is 2972 (which is part of search results). The rating is 5
 
 ### Add Tag
-http://localhost:3002/tag_assignments.json
+http://vchoose.us/tag_assignments.json
 
 Type: POST
 
