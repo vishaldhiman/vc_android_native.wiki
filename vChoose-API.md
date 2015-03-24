@@ -1,5 +1,7 @@
 # vChoose API Documentation
 
+* You can use Postman Chrome plugin to test these API calls.
+
 [Main API Documentation](http://docs.vchoose.apiary.io/#reference)
 
 ## API Calls
