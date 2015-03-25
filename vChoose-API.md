@@ -92,3 +92,18 @@ Params:
 
 Notes:
 * authentication_token is optional in the header, but please pass it so that we can save it for the user.
+
+### Spellcheck
+http://vchoose.us/api/v1/public/spellcheck?q=vegar&count=5
+
+Type: GET
+
+Params:
+* q = 'Vegar' check spelling of this term
+* count = 5  (max number of responses requested)
+
+Notes:
+* Use this to provide google like 'Did you mean' functionality
+* The way it works is
+** First do spellcheck and see if there are suggestions for corrected spelling (for ex, vegar probably means vegan)
+** If no spellcheck resuls are found, this does more popular term search. (For ex, for 'fried race', this will suggest 'fried rice')
