@@ -17,6 +17,16 @@ params:
 * radius (required) - radius of search
 * search_priority (optional) - relevance (default)/ avg_rating/price_asc/price_desc/rating_price
 
+### Get Restaurant Info
+http://vchoose.us/api/v1/public/restaurants/1167/details
+Type: GET
+
+params:
+* 1167 in the above example is the restaurant_id which you know from the search results
+* authentication_token is optional - but do pass it so that we can provide the vRecommends section
+
+Note: if
+
 ### Signup via email
 http://vchoose.us/users.json
 
