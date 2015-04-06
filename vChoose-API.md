@@ -39,7 +39,7 @@ params:
 * email
 * password
 
-Response: error message, or success. On success, save the "auth_token": "mVxun2LxV-3_VziMn58A". Include this and name it as 'authentication_token' in the header for all subsequent calls
+Response: error message, or success. Save the userid that is returned. userid can be used for getting user profile. On success, save the "auth_token": "mVxun2LxV-3_VziMn58A". Include this and name it as 'authentication_token' in the header for all subsequent calls
 
 ### Get User Info
 http://vchoose.us/api/v1/public/user/6/details
