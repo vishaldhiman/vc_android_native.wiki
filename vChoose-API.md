@@ -19,6 +19,7 @@ params:
 
 ### Get Restaurant Info
 http://vchoose.us/api/v1/public/restaurants/1167/details
+
 Type: GET
 
 params:
