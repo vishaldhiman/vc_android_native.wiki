@@ -78,13 +78,14 @@ Type: GET
 Notes:
 * Login authentication_token not required. Though you should pass it so that we can save what users are searching for what - much like google.
 
-### Submit Ratings
+### Submit Ratings & Reviews
 http://vchoose.us/api/v1/public/menu_items/2972/rate/5?format=json
 
 Type: POST
 
 Params:
 * rating[rateable_type] = 'MenuItem'
+* rating[review] = 'Some awesome review text'  (optional)
 
 Notes:
 * authentication_token is required
