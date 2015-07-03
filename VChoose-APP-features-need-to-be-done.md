@@ -7,7 +7,7 @@
 5. Restaurant Info page and Menu layout improvement
 6. --yelp rating layout modification
 7. --restaurant phone number null problem
-8. Restaurant phone number to be clickable
+8. --Restaurant phone number to be clickable
 9. Action bar with home button and menu button
 10. --Map point display problem to be fixed
 11. Dish customizing function
