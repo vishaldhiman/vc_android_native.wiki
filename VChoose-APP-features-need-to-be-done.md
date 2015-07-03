@@ -3,7 +3,7 @@
 1. Facebook: log in and like it
 2. ID and Password log in, log-in page design
 3. Registration
-4. User Photo display (reviewer and user)
+4. User Photo display (--reviewer and user)
 5. Restaurant Info page and Menu layout improvement
 6. yelp rating layout modification
 7. restaurant phone number null problem
