@@ -42,7 +42,7 @@ Note: though not required, for simplicity, lets keep username & email same
 Response: error message, or success. On success, save the "authentication_token": "mVxun2LxV-3_VziMn58A". This token is the same as if the user is logged in
 
 ### Login via email
-http://vchoose.us/users/sign_in.json
+https://vchoose.us/users/sign_in.json
 
 Type: POST
 
