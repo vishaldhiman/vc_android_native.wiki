@@ -119,3 +119,19 @@ Notes:
 * The way it works is
 ** First do spellcheck and see if there are suggestions for corrected spelling (for ex, vegar probably means vegan)
 ** If no spellcheck resuls are found, this does more popular term search. (For ex, for 'fried race', this will suggest 'fried rice')
+
+### Upload Image
+http://localhost:3002/restaurants/india-garden-199c2f32-f286-44a2-a563-bc30c6876b6f/menu_items/16130
+
+Type: PUT   (PUT is just like POST but is used for update)
+
+Params:
+* remotipart_submitted = true
+* restaurant_id = 'india-garden-199c2f32-f286-44a2-a563-bc30c6876b6f'  (This is also part of the URL)
+* id = 16130   (This is the menu item id)
+* menu_item[assets_attributes[0[file]]] = <<actual_file_as_multipart>> 
+
+Notes:
+* Note that though on the website we are only allowing 1 image per dish, the index 0 in the file means that the system can allow multiple files using index 0,1,... - the client needs to take care which index to update. However, the search API only returns 1 image in the thumbnail key.
+** Only 1 thumbnail per dish really speeds up the results.
+* We can build a menu_item API call that can return all the ratings & images for a dish.
